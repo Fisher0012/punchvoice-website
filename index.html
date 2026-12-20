@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PunchVoice — AI Voice Punch List, Snag List &amp; Site Audit PDF Report</title>
+  <meta name="description" content="Snap defect photos, draw red callouts one-handed, speak one raw jobsite sentence offline, and export branded signed inspection PDF reports on iPhone &amp; iPad." />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --paper: #f8fafc;
+      --ink: #0f172a;
+      --accent: #2563eb;
+      --danger: #dc2626;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: #f8fafc;
+      line-height: 1.6;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 48px 24px; }
+    header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 56px; }
+    .brand { font-weight: 800; font-size: 1.35rem; letter-spacing: -0.02em; display: flex; align-items: center; gap: 10px; }
+    .dot { width: 12px; height: 12px; border-radius: 50%; background: var(--danger); display: inline-block; }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 20px; font-size: 0.95rem; }
+    nav a:hover { color: #fff; }
+    .hero { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 36px; align-items: center; margin-bottom: 64px; }
+    @media (max-width: 760px) { .hero { grid-template-columns: 1fr; } }
+    .pill { display: inline-block; background: rgba(220,38,38,0.18); color: #fca5a5; font-weight: 700; font-size: 0.78rem; padding: 6px 12px; border-radius: 999px; margin-bottom: 16px; letter-spacing: 0.04em; }
+    h1 { font-size: 2.65rem; line-height: 1.14; letter-spacing: -0.03em; margin-bottom: 18px; }
+    .lead { color: #cbd5e1; font-size: 1.1rem; margin-bottom: 28px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 12px; }
+    .badge { background: var(--card); border: 1px solid #334155; padding: 10px 16px; border-radius: 10px; font-size: 0.88rem; font-weight: 600; }
+    .demo-card { background: var(--paper); color: var(--ink); border-radius: 16px; padding: 24px; box-shadow: 0 24px 48px rgba(0,0,0,0.35); }
+    .quote { background: #e2e8f0; padding: 12px 14px; border-radius: 10px; font-style: italic; font-size: 0.9rem; margin-bottom: 14px; color: #334155; }
+    .tag-high { display: inline-block; background: var(--danger); color: #fff; font-size: 0.72rem; font-weight: 800; padding: 3px 8px; border-radius: 999px; margin-right: 6px; }
+    .demo-title { font-weight: 800; font-size: 1.08rem; margin: 8px 0 6px; }
+    .demo-meta { font-size: 0.84rem; color: #475569; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-bottom: 56px; }
+    .card { background: var(--card); border: 1px solid #334155; border-radius: 14px; padding: 22px; }
+    .card h3 { font-size: 1.08rem; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 0.92rem; }
+    footer { border-top: 1px solid #1e293b; padding-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; color: var(--muted); font-size: 0.86rem; gap: 12px; }
+    footer a { color: #cbd5e1; text-decoration: none; margin-right: 16px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand"><span class="dot"></span> PunchVoice</div>
+      <nav>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="support.html">Support &amp; Terms</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <span class="pill">BUILT FOR US/CA PUNCH LISTS &amp; UK/AU SNAGGING</span>
+        <h1>Stop Thumb-Typing Walkthroughs in the Sun.</h1>
+        <p class="lead">Snap up to 4 photos, draw a red circle one-handed, hold the mic and speak naturally. PunchVoice transcribes offline immediately, structures trade &amp; priority with AI, and exports signed client-ready PDFs.</p>
+        <div class="badges">
+          <div class="badge">iOS &amp; iPadOS 17+</div>
+          <div class="badge">100% Offline Speech Capture</div>
+          <div class="badge">Free Private iCloud Sync</div>
+          <div class="badge">First 2 Full PDFs Free</div>
+        </div>
+      </div>
+
+      <div class="demo-card">
+        <div style="font-size:0.74rem;font-weight:700;color:#64748b;margin-bottom:6px;">SPOKEN ON SITE (3 SECONDS)</div>
+        <div class="quote">&ldquo;Master bath 2nd floor under double vanity, P-trap supply joint actively dripping — urgent, tell plumber Mike fix before Friday.&rdquo;</div>
+        <div style="font-size:0.74rem;font-weight:700;color:#2563eb;margin-bottom:6px;">STRUCTURED PDF DEFECT ITEM #01</div>
+        <div><span class="tag-high">HIGH PRIORITY</span><span class="demo-meta">Plumbing &bull; Master Bathroom, 2nd Floor</span></div>
+        <div class="demo-title">Active P-Trap Supply Leak Under Double Vanity</div>
+        <p class="demo-meta"><strong>Action:</strong> Tighten or replace P-trap supply seal, dry cabinet base, and leak-test joint.<br/><strong>Assignee:</strong> Plumber Mike &bull; <strong>Due:</strong> Before Friday walkthrough</p>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>Offline-First Dual-Stage Voice</h3>
+        <p>Concrete basement or rural build? Apple on-device speech saves your raw transcript locally right away and polishes trade, priority, and action automatically when signal returns.</p>
+      </div>
+      <div class="card">
+        <h3>Crash-Proof 100+ Photo PDFs</h3>
+        <p>Choose Clean Executive, Grid Compact, or Photo Heavy templates with company logo, cover summary stats, timestamps, and electronic signature — engineered never to crash or wash out in Dark Mode.</p>
+      </div>
+      <div class="card">
+        <h3>Zero Accounts. Private iCloud.</h3>
+        <p>Walk the job site with your iPhone and review on your iPad in the site office via your own Apple iCloud Private Database — zero sign-up walls or extra sync fees.</p>
+      </div>
+    </section>
+
+    <footer>
+      <div>&copy; 2026 PunchVoice Field Engineering Tools. All rights reserved.</div>
+      <div>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="support.html">Support &amp; EULA Terms</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
